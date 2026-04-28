@@ -37,7 +37,7 @@
         text-transform: uppercase;
       ">BERANDA</a>
 
-      <a href="#" style="
+      <a href="/divisi" style="
         color: white;
         text-decoration: none;
         font-family: 'Montserrat', sans-serif;
